@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-label="Inventory system preview">
+  <rect width="900" height="560" fill="#eef4f4"/>
+  <rect x="58" y="56" width="784" height="448" rx="18" fill="#ffffff"/>
+  <rect x="108" y="104" width="250" height="30" rx="15" fill="#18212f"/>
+  <rect x="632" y="100" width="150" height="40" rx="8" fill="#0f8b8d"/>
+  <rect x="108" y="176" width="674" height="54" rx="10" fill="#f8fafc" stroke="#dbe2ea"/>
+  <rect x="108" y="248" width="674" height="54" rx="10" fill="#f8fafc" stroke="#dbe2ea"/>
+  <rect x="108" y="320" width="674" height="54" rx="10" fill="#f8fafc" stroke="#dbe2ea"/>
+  <rect x="108" y="392" width="674" height="54" rx="10" fill="#f8fafc" stroke="#dbe2ea"/>
+  <rect x="136" y="195" width="118" height="16" rx="8" fill="#5f6d7e"/>
+  <rect x="136" y="267" width="140" height="16" rx="8" fill="#5f6d7e"/>
+  <rect x="136" y="339" width="100" height="16" rx="8" fill="#5f6d7e"/>
+  <rect x="136" y="411" width="130" height="16" rx="8" fill="#5f6d7e"/>
+  <rect x="566" y="192" width="70" height="22" rx="11" fill="#f2b84b"/>
+  <rect x="566" y="264" width="70" height="22" rx="11" fill="#c8553d"/>
+  <rect x="566" y="336" width="70" height="22" rx="11" fill="#0f8b8d"/>
+  <rect x="566" y="408" width="70" height="22" rx="11" fill="#477998"/>
+  <rect x="676" y="194" width="74" height="18" rx="9" fill="#dbe2ea"/>
+  <rect x="676" y="266" width="74" height="18" rx="9" fill="#dbe2ea"/>
+  <rect x="676" y="338" width="74" height="18" rx="9" fill="#dbe2ea"/>
+  <rect x="676" y="410" width="74" height="18" rx="9" fill="#dbe2ea"/>
+</svg>
